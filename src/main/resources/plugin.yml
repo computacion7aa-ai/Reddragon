@@ -1,0 +1,11 @@
+name: RedDragonBoss
+version: 1.0
+main: me.lumo.reddragon.RedDragonBoss
+description: Plugin del Dragón Boss Rojo para Minecraft
+authors: [Lumo]
+
+commands:
+  dragon:
+    description: Invoca el Dragón Boss Rojo
+    usage: /<command>
+    permission: dragon.use
